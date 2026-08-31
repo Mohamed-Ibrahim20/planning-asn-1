@@ -17,7 +17,7 @@
         (and (= ?x1 ?x2)
         (adjacent ?y1 ?y2)
         )
-        (and (= ?x1 ?x2)
+        (and (adjacent ?x1 ?x2)
         (adjacent ?y1 ?y2)
         )        
 )
